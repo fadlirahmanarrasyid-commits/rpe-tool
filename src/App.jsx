@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import { Calculator, BookOpen, Calendar, CheckCircle, AlertTriangle, Plus, Trash2, CalendarDays, X, Printer, ArrowLeft, Settings, Download, Upload, Info, Mail, CreditCard, ExternalLink, Heart, History, Users, Database, Save, HardDrive, Smartphone } from 'lucide-react';
+import { Calculator, BookOpen, Calendar, CheckCircle, AlertTriangle, Plus, Trash2, CalendarDays, X, Printer, ArrowLeft, Settings, Download, Upload, Info, Mail, CreditCard, ExternalLink, Heart, History, Users, Database, Save, HardDrive, Smartphone, LayoutList, FileSpreadsheet } from 'lucide-react';
 
 // Ikon SVG Khusus untuk menggantikan ikon merek yang dihapus dari Lucide
 const InstagramIcon = ({ className }) => (
